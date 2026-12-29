@@ -1,19 +1,20 @@
 # codeforces-solutions
 
-Accepted solutions from my Codeforces profile: **[Youssef_CS](https://codeforces.com/profile/Youssef_CS)**.
+An **index** of my accepted Codeforces submissions from **[Youssef_CS](https://codeforces.com/profile/Youssef_CS)**. This repository holds no source files, and it does not pretend to: every row is a claim about a submission on Codeforces, and the claim is checked rather than copied.
 
-The table below is the index, and every row of it is checked against the Codeforces API by `verify_table.py` before a push is allowed to pass: the submission id must exist in the account's history, its verdict must be `OK`, and the rating in the table must be the rating Codeforces reports.
+Every row is verified against the Codeforces API by `verify_table.py` on every push: the submission id must exist in the account's history, its verdict must be `OK`, and the rating in the table must be the rating Codeforces reports.
 
-The source files are **not committed yet**. Codeforces shows a submission's source only to the signed-in owner, so the code has to be exported from the account page; the table is honest about what exists until that export happens.
+Why there are no sources here: Codeforces shows a submission's source only to the signed-in owner, so the code has to be exported from the account page, and publishing solutions to a problem while its contest or practice window is live is against the platform's rules. The index is what can be shown honestly today; the code stays on the platform where the verdict can be checked.
 
 | # | problem | rating | language | accepted | submission |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | 800 | C++20 (GCC 13-64) | 2026-11-18 | [399053898](https://codeforces.com/contest/4/submission/399053898) |
 
-## What this is not
+## What this is, and what it is not
 
-- Not a solutions dump from other people. Everything here is my own accepted submission.
-- Not auto-generated. I add a file when I solve a problem, so the repo lags my profile by a day or two at most.
+- An index, not a code archive: one row per accepted submission, with the problem and the submission linked so the verdict can be checked without trusting this repository.
+- Not a dump from other people. Every row is my own submission on my own profile.
+- Not auto-generated: a row is added when I solve a problem, so the table lags the profile by a day or two at most.
 
 ## Profile
 
